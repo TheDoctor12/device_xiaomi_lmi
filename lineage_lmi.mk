@@ -11,6 +11,9 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
+# The Qualcomm wireless display comes with the vendor files
+TARGET_PROVIDES_WFD := true
+
 # Inherit from lmi device
 $(call inherit-product, device/xiaomi/lmi/device.mk)
 
